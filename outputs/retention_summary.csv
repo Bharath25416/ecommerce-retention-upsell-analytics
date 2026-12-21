@@ -1,0 +1,14 @@
+prototype_status,segment_type,segment_name,customer_count,churned_count,churn_rate_pct,avg_orders,avg_spend_usd,total_spend_usd
+Synthetic / Sample Prototype,tenure_band,01. 0-6 months,300,155,51.67,4.1,310.55,93163.5
+Synthetic / Sample Prototype,tenure_band,02. 7-12 months,284,113,39.79,5.94,462.03,131217.44
+Synthetic / Sample Prototype,tenure_band,03. 13-24 months,618,163,26.38,8.17,641.15,396229.68
+Synthetic / Sample Prototype,tenure_band,04. 25+ months,1798,102,5.67,14.9,1156.37,2079151.33
+Synthetic / Sample Prototype,engagement_tier,At-Risk Early Stage,216,131,60.65,2.06,165.48,35744.52
+Synthetic / Sample Prototype,engagement_tier,Core Active / Standard,1353,402,29.71,10.68,608.06,822709.64
+Synthetic / Sample Prototype,engagement_tier,Upsell Candidate,508,0,0.0,7.19,577.58,293409.37
+Synthetic / Sample Prototype,engagement_tier,High-Value Loyal,923,0,0.0,17.54,1677.03,1547898.42
+Synthetic / Sample Prototype,order_frequency,01. 1-2 orders,163,96,58.9,1.54,114.42,18650.52
+Synthetic / Sample Prototype,order_frequency,02. 3-6 orders,569,242,42.53,4.67,374.12,212875.76
+Synthetic / Sample Prototype,order_frequency,03. 7-12 orders,991,162,16.35,9.48,726.24,719706.62
+Synthetic / Sample Prototype,order_frequency,04. 13+ orders,1277,33,2.58,17.58,1369.25,1748529.05
+Synthetic / Sample Prototype,baseline_model_metrics,"LogReg (test_n=750, acc=0.8427, roc_auc=0.8519)",1984,,17.77,,1148.87,
